@@ -1,0 +1,13 @@
+---
+layout: base.njk
+title: Tentang Saya
+---
+{% set about = profil %}
+{% set descriptionText = profil.bio %}
+{% set photoLabel = "Foto profil" %}
+{% set portrait = true %}
+{% set fields = [
+  ["name", "Nama"], ["nim", "NIM"], ["prodi", "Prodi"],
+  ["jurusan", "Jurusan"], ["fakultas", "Fakultas"], ["periode", "Periode Magang"]
+] %}
+{% include "about.njk" %}

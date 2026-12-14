@@ -1,0 +1,31 @@
+<article class="wrap interior about">
+  <h1>{{ title }}</h1>
+  <div class="about-spread">
+    <div class="about-record{% if portrait %} is-portrait{% endif %}">
+      <div class="about-frame">
+        <div class="about-media">
+          {% if about.photo %}
+          <img src="{{ about.photo }}" alt="{{ about.photoAlt or photoLabel }}">
+          {% else %}
+          <p>{{ photoLabel }}<br><span class="meta">Belum diunggah</span></p>
+          {% endif %}
+        </div>
+      </div>
+      <dl class="notebook">
+        {% for key, label in fields %}
+        {% set value = (about[key] or "") | trim %}
+        <div class="notebook-row">
+          <dt>{{ label }}</dt>
+          <dd{% if not value %} class="field-empty"{% endif %}>{{ value or "Belum diisi" }}</dd>
+        </div>
+        {% endfor %}
+      </dl>
+    </div>
+    {% if descriptionText or about.sample %}
+    <div class="about-copy">
+      {% if descriptionText %}<p class="about-description">{{ descriptionText }}</p>{% endif %}
+      {% if about.sample %}<p class="meta">Contoh profil mahasiswa</p>{% endif %}
+    </div>
+    {% endif %}
+  </div>
+</article>

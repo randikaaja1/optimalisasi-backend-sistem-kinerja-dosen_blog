@@ -1,0 +1,97 @@
+media:
+  input: src/assets/uploads
+  output: /assets/uploads
+
+components:
+  stage:
+    type: select
+    label: Tahap magang
+    required: true
+    options:
+      values: [Orientasi, Observasi, Pelaksanaan, Evaluasi]
+
+content:
+  - name: jurnal
+    label: Jurnal Kegiatan
+    type: collection
+    path: src/catatan
+    format: yaml-frontmatter
+    filename: "{primary}.md"
+    subfolders: false
+    exclude: [catatan.11tydata.js]
+    view:
+      fields: [title, date, week, stage]
+      primary: title
+      sort: [date, week, title]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Judul, type: string, required: true }
+      - { name: date, label: Tanggal kegiatan, type: date, required: true, options: { format: yyyy-MM-dd } }
+      - { name: week, label: Pekan ke, type: number, required: true, options: { min: 1, step: 1 } }
+      - { name: topic, label: Topik, type: string, required: true }
+      - { name: stage, component: stage }
+      - { name: summary, label: Ringkasan, type: text, required: true }
+      - { name: body, label: Isi jurnal, type: rich-text, required: true }
+      - { name: example, label: Lihat contoh, type: text }
+      - { name: takeaway, label: Bekal untuk pembaca, type: text }
+      - { name: sample, label: Tandai sebagai contoh pembelajaran, type: boolean, default: false }
+
+  - name: beranda
+    label: Beranda
+    type: file
+    path: src/_data/beranda.json
+    operations: false
+    fields:
+      - { name: title, label: Nama blog, type: string, required: true }
+      - { name: cover, label: Foto sampul, type: image }
+      - { name: coverAlt, label: Teks alternatif foto sampul, type: string }
+      - { name: intro, label: Isi kartu deskripsi, type: text, required: true }
+      - { name: description, label: Deskripsi untuk mesin pencari, type: text }
+
+  - name: tampilan
+    label: Tampilan situs
+    type: file
+    path: src/_data/tampilan.json
+    operations: false
+    fields:
+      - { name: backgroundPhoto, label: Foto latar (opsional), type: image }
+      - { name: showGrid, label: Tampilkan grid, type: boolean, default: true }
+
+  - name: identitas
+    label: Logo dan ikon situs
+    type: file
+    path: src/_data/identitas.json
+    operations: false
+    fields:
+      - { name: logo1, label: Logo kiri pertama, type: image }
+      - { name: logo2, label: Logo kiri kedua, type: image }
+      - { name: favicon, label: Ikon tab browser (favicon), type: image }
+
+  - name: profil
+    label: Tentang Saya
+    type: file
+    path: src/_data/profil.json
+    operations: false
+    fields:
+      - { name: name, label: Nama, type: string }
+      - { name: nim, label: NIM, type: string }
+      - { name: prodi, label: Prodi, type: string }
+      - { name: jurusan, label: Jurusan, type: string }
+      - { name: fakultas, label: Fakultas, type: string }
+      - { name: periode, label: Periode magang, type: string }
+      - { name: bio, label: Perkenalan, type: text }
+      - { name: photo, label: Foto profil (opsional), type: image }
+      - { name: photoAlt, label: Teks alternatif foto, type: string }
+      - { name: sample, label: Tandai sebagai contoh profil, type: boolean }
+
+  - name: magang
+    label: Tentang Magang
+    type: file
+    path: src/_data/magang.json
+    operations: false
+    fields:
+      - { name: place, label: Nama tempat, type: string }
+      - { name: address, label: Alamat, type: text }
+      - { name: intro, label: Deskripsi magang, type: text, required: true }
+      - { name: photo, label: Foto magang (opsional), type: image }
+      - { name: photoAlt, label: Teks alternatif foto, type: string }

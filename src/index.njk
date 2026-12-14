@@ -1,0 +1,25 @@
+---
+layout: base.njk
+---
+{% set latest = collections.journal | first %}
+{% set cover = beranda.cover or "/assets/images/diary.webp" %}
+<div class="wrap home">
+  <img class="home-cover" src="{{ cover }}" alt="{{ beranda.coverAlt or (figures.notebook.alt if cover == '/assets/images/diary.webp' else '') }}" fetchpriority="high">
+
+  <header class="home-description">
+    <h1>{{ beranda.title }}</h1>
+    <p class="lead">{{ beranda.intro }}</p>
+  </header>
+
+  <section class="latest">
+    <h2>Jurnal terbaru</h2>
+    {% if latest %}
+    <article>
+      <h3>{{ latest.data.title }}</h3>
+      <p class="meta"><time datetime="{{ latest.date | isoDate }}">{{ latest.date | tanggal }}</time> · Pekan {{ latest.data.week }}{% if latest.data.sample %} · Contoh pembelajaran{% endif %}</p>
+      <p>{{ latest.data.summary }}</p>
+      <a class="ink-link" href="{{ latest.url }}">Baca selengkapnya <span aria-hidden="true">→</span></a>
+    </article>
+    {% else %}<p>Jurnal pertama belum diterbitkan.</p>{% endif %}
+  </section>
+</div>

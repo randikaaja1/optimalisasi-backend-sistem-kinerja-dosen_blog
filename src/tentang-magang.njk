@@ -1,0 +1,9 @@
+---
+layout: base.njk
+title: Tentang Magang
+---
+{% set about = magang %}
+{% set descriptionText = magang.intro %}
+{% set photoLabel = "Foto tempat magang" %}
+{% set fields = [["place", "Nama Tempat"], ["address", "Alamat"]] %}
+{% include "about.njk" %}

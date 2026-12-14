@@ -1,0 +1,14 @@
+<ul class="entry-list">
+  {% for post in posts %}
+  <li data-entry data-week="{{ post.data.week }}" data-topic="{{ post.data.topic }}">
+    <a class="entry" href="{{ post.url }}">
+      <div>
+        <h3>{{ post.data.title }}</h3>
+        <div class="meta"><time datetime="{{ post.date | isoDate }}">{{ post.date | tanggal }}</time> · Pekan {{ post.data.week }}{% if post.data.sample %} · Contoh{% endif %}</div>
+        <p>{{ post.data.summary }}</p>
+      </div>
+      <span class="jump" aria-hidden="true">↗</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>

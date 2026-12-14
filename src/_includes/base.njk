@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url != "/" %}{{ title }} · {% endif %}{{ beranda.title }}</title>
+  <meta name="description" content="{{ summary or description or beranda.description }}">
+  <link rel="icon" href="{{ identitas.favicon or '/assets/mark.svg' }}">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="describedby" href="/assets/images/LICENSE.txt" type="text/plain" title="Lisensi foto arsip">
+  <script defer src="/assets/site.js"></script>
+</head>
+<body id="atas">
+  {% if tampilan.backgroundPhoto or tampilan.showGrid %}
+  <div class="site-backdrop{% if tampilan.showGrid %} with-grid{% endif %}" aria-hidden="true">
+    {% if tampilan.backgroundPhoto %}<img src="{{ tampilan.backgroundPhoto }}" alt="" decoding="async" fetchpriority="low">{% endif %}
+  </div>
+  {% endif %}
+  <a class="skip-link" href="#isi">Langsung ke isi</a>
+  <header class="masthead wrap">
+    <a class="brand" href="/">
+      {% for logo in [identitas.logo1, identitas.logo2] %}{% if logo %}<img src="{{ logo }}" alt="">{% endif %}{% endfor %}
+      <span>{{ beranda.title }}</span>
+    </a>
+    <button type="button" class="menu-toggle" aria-controls="navigasi" aria-expanded="false" hidden>Menu</button>
+    <nav id="navigasi" aria-label="Menu utama">
+      {% for label, link in [ ["Beranda","/"], ["Tentang Saya","/tentang-saya/"], ["Jurnal Kegiatan","/jurnal/"], ["Tentang Magang","/tentang-magang/"] ] %}
+      <a href="{{ link }}"{% if page.url == link %} aria-current="page"{% elif link == "/jurnal/" and layout == "article.njk" %} aria-current="location"{% endif %}>{{ label }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+  <main id="isi" tabindex="-1">{{ content | safe }}</main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p><strong>Magang Sistem Informasi</strong><br>Jurusan Teknik Informatika<br>Fakultas Teknik dan Kejuruan</p>
+      <p class="footer-end">@2026<br><a href="#atas">Gulir ke atas <span aria-hidden="true">↑</span></a></p>
+    </div>
+  </footer>
+</body>
+</html>

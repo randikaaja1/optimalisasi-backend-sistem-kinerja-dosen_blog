@@ -1,0 +1,6 @@
+[
+  {"name":"Orientasi","slug":"orientasi","question":"Siapa memakai catatan ini?","description":"Kenali orang yang mencatat dan orang yang memakai hasilnya. Mulailah dengan mengikuti satu permohonan dari meja pertama.","figure":"pad"},
+  {"name":"Observasi","slug":"observasi","question":"Ke mana berkas kembali?","description":"Ikuti berkas yang belum lengkap. Jalur kembali sering menjelaskan bagian proses yang luput dari diagram pertama.","figure":"flow"},
+  {"name":"Pelaksanaan","slug":"pelaksanaan","question":"Apa yang sebenarnya dihitung?","description":"Bandingkan jumlah baris dengan jumlah permohonan. Satu identitas dapat muncul lebih dari sekali ketika statusnya berubah.","figure":"ledger"},
+  {"name":"Evaluasi","slug":"evaluasi","question":"Selesai bagi siapa?","description":"Baca kembali status layanan dari sisi petugas dan pemohon. Keduanya bisa membutuhkan jawaban yang berbeda.","figure":"notebook"}
+]
