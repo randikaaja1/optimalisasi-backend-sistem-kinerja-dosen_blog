@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.url != "/" %}{{ title }} · {% endif %}{{ beranda.title }}</title>
-  <meta name="description" content="{{ summary or description or beranda.description }}">
+  <meta name="description" content="{{ description or beranda.description }}">
   <link rel="icon" href="{{ identitas.favicon or '/assets/mark.svg' }}">
   <link rel="stylesheet" href="/assets/site.css">
   <link rel="describedby" href="/assets/images/LICENSE.txt" type="text/plain" title="Lisensi foto arsip">

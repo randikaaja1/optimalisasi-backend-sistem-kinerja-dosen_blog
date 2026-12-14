@@ -83,7 +83,6 @@ a, button { touch-action: manipulation; }
 .entry h3 { font-size: var(--subhead); }
 .entry .meta { margin-top: 6px; }
 .entry:hover h3, .entry:focus-visible h3 { text-decoration: underline; text-decoration-thickness: 2px; }
-.entry p { color: var(--ink); margin-block: 8px; }
 .jump { font-size: var(--lead); color: var(--blue); transition: transform .2s; }
 .entry:hover .jump { transform: translate(2px, -2px); }
 
@@ -99,7 +98,7 @@ a, button { touch-action: manipulation; }
 .index-group { margin-block: 22px; }
 .index-links { margin-top: 4px; display: flex; flex-wrap: wrap; gap: 0 14px; }
 .index-links a { padding-block: 6px; text-decoration: none; }
-.index-links a[aria-current], .index-links a:hover { color: var(--blue); text-decoration: underline 2px; font-weight: 650; }
+.index-links a[aria-current], .index-links a:hover { color: var(--blue); text-decoration: underline 2px; }
 .archive-results { grid-column: 2; }
 .archive-index[hidden] + .archive-results { grid-column: 1 / -1; }
 .result-count { margin-block: 6px 20px; }
@@ -152,8 +151,6 @@ a, button { touch-action: manipulation; }
 .prose h2:not(:first-child), .prose h3:not(:first-child) { margin-top: 36px; }
 .reading-note { align-self: start; padding: 22px 26px; background: var(--wash); }
 .reading-note a { margin-top: 15px; }
-.example, .takeaway { margin-top: 32px; padding: 22px 26px; background: var(--wash); }
-.takeaway { background: var(--blue); color: white; }
 .prose img { height: auto; }
 .prose table { border-collapse: collapse; width: 100%; }
 .prose th, .prose td { padding: 10px; text-align: left; border-bottom: 1px solid var(--pale); }

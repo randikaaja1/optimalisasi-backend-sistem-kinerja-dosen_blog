@@ -4,16 +4,16 @@ title: Jurnal Kegiatan
 permalink: /jurnal/
 ---
 <div class="wrap interior">
-  <header class="page-heading"><h1>{{ title }}</h1><p class="lead">Baca catatan menurut pekan, atau ikuti satu topik dari orientasi hingga evaluasi.</p></header>
+  <header class="page-heading"><h1>{{ title }}</h1><p class="lead">Baca catatan berdasarkan minggu kegiatan atau topik.</p></header>
   {% set posts = collections.journal %}
   {% if posts.length %}
   <div class="archive-layout" data-archive>
     <nav class="archive-index" aria-label="Indeks jurnal" hidden>
       <h2>Daftar isi</h2>
-      {% for key, label in [["week","Pekan"], ["topic","Topik"]] %}
+      {% for key, label in [["week","Minggu ke"], ["topic","Topik"]] %}
       <div class="index-group"><h3>{{ label }}</h3><div class="index-links">
         {% for value in posts | choices(key) %}
-        <a href="?{{ key }}={{ value | string | urlencode }}" data-filter="{{ key }}" data-value="{{ value }}">{% if key == "week" %}Pekan {% endif %}{{ value }}</a>
+        <a href="?{{ key }}={{ value | string | urlencode }}" data-filter="{{ key }}" data-value="{{ value }}">{% if key == "week" %}Minggu ke-{% endif %}{{ value }}</a>
         {% endfor %}
       </div></div>
       {% endfor %}
@@ -22,7 +22,7 @@ permalink: /jurnal/
     <div class="archive-results">
       <h2>Catatan lapangan</h2><p class="result-count" role="status">{{ posts.length }} catatan</p>
       {% include "list.njk" %}
-      <p data-empty hidden>Belum ada jurnal untuk pilihan ini. Pilih pekan atau topik lain, atau tampilkan semua catatan.</p>
+      <p data-empty hidden>Belum ada jurnal untuk pilihan ini. Pilih minggu atau topik lain, atau tampilkan semua catatan.</p>
     </div>
   </div>
   {% else %}<p>Jurnal pertama belum diterbitkan.</p>{% endif %}

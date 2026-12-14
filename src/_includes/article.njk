@@ -4,14 +4,11 @@ layout: base.njk
 <article class="wrap interior article">
   <header class="page-heading">
     <a class="ink-link" href="/jurnal/">← Arsip jurnal</a>
-    <h1>{{ title }}</h1><p class="lead">{{ summary }}</p>
-    <p class="meta"><time datetime="{{ page.date | isoDate }}">{{ page.date | tanggal }}</time> · Pekan {{ week }} · {{ stage }}{% if sample %} · Contoh pembelajaran{% endif %}</p>
+    <h1>{{ title }}</h1>
+    <p class="meta"><time datetime="{{ page.date | isoDate }}">{{ page.date | tanggal }}</time> · Minggu ke-{{ week }}{% if sample %} · Contoh pembelajaran{% endif %}</p>
   </header>
   <div class="article-grid">
-    <div class="prose">{{ content | safe }}
-      {% if example %}<details class="example"><summary>Lihat contoh</summary><p>{{ example }}</p></details>{% endif %}
-      {% if takeaway %}<aside class="takeaway"><h2>Bekal untuk pembaca</h2><p>{{ takeaway }}</p></aside>{% endif %}
-    </div>
+    <div class="prose">{{ content | safe }}</div>
     <aside class="reading-note"><strong>Topik catatan</strong><p>{{ topic }}</p><a class="ink-link" href="/tentang-magang/">Tentang magang →</a></aside>
   </div>
 </article>

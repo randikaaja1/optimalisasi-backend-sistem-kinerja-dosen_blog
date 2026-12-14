@@ -2,14 +2,6 @@ media:
   input: src/assets/uploads
   output: /assets/uploads
 
-components:
-  stage:
-    type: select
-    label: Tahap magang
-    required: true
-    options:
-      values: [Orientasi, Observasi, Pelaksanaan, Evaluasi]
-
 content:
   - name: jurnal
     label: Jurnal Kegiatan
@@ -20,20 +12,16 @@ content:
     subfolders: false
     exclude: [catatan.11tydata.js]
     view:
-      fields: [title, date, week, stage]
+      fields: [title, date, week]
       primary: title
       sort: [date, week, title]
       default: { sort: date, order: desc }
     fields:
       - { name: title, label: Judul, type: string, required: true }
       - { name: date, label: Tanggal kegiatan, type: date, required: true, options: { format: yyyy-MM-dd } }
-      - { name: week, label: Pekan ke, type: number, required: true, options: { min: 1, step: 1 } }
+      - { name: week, label: Minggu ke, type: number, required: true, options: { min: 1, step: 1 } }
       - { name: topic, label: Topik, type: string, required: true }
-      - { name: stage, component: stage }
-      - { name: summary, label: Ringkasan, type: text, required: true }
       - { name: body, label: Isi jurnal, type: rich-text, required: true }
-      - { name: example, label: Lihat contoh, type: text }
-      - { name: takeaway, label: Bekal untuk pembaca, type: text }
       - { name: sample, label: Tandai sebagai contoh pembelajaran, type: boolean, default: false }
 
   - name: beranda

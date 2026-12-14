@@ -27,7 +27,7 @@ Masuk ke [Pages CMS](https://app.pagescms.org/) dengan GitHub. Izinkan akses apl
 - **Tampilan situs:** pilih **Foto latar** untuk semua halaman dan aktifkan atau matikan **Tampilkan grid**. Kosongkan foto untuk menggunakan latar putih. Pengaturan ini terpisah dari foto sampul Beranda.
 - **Logo dan ikon situs:** unggah hingga dua logo untuk kiri atas dan satu favicon untuk tab browser. Slot logo yang kosong tidak ditampilkan. Jika favicon kosong, situs menggunakan ikon buku bawaan.
 - **Tentang Saya:** nama, NIM, prodi, jurusan, fakultas, periode magang, foto opsional, dan deskripsi profil.
-- **Jurnal Kegiatan:** buat satu entri per kegiatan. Isi tanggal, pekan, tahap, topik, ringkasan, dan isi utama. Isi kolom contoh dan bekal pembaca bila relevan. Gunakan istilah topik yang sama agar filter mengelompokkannya.
+- **Jurnal Kegiatan:** buat satu entri per kegiatan. Isi judul, tanggal, minggu ke, topik, dan isi jurnal. Gunakan istilah topik yang sama agar filter mengelompokkannya.
 - **Tentang Magang:** nama tempat, alamat, foto opsional, dan deskripsi kegiatan.
 
 Entri terbaru menurut **tanggal kegiatan** menjadi sorotan Beranda. Menyimpan konten melalui CMS membuat perubahan di GitHub; tunggu workflow selesai untuk melihatnya di situs publik.

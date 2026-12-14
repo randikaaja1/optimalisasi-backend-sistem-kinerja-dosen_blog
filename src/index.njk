@@ -16,8 +16,7 @@ layout: base.njk
     {% if latest %}
     <article>
       <h3>{{ latest.data.title }}</h3>
-      <p class="meta"><time datetime="{{ latest.date | isoDate }}">{{ latest.date | tanggal }}</time> · Pekan {{ latest.data.week }}{% if latest.data.sample %} · Contoh pembelajaran{% endif %}</p>
-      <p>{{ latest.data.summary }}</p>
+      <p class="meta"><time datetime="{{ latest.date | isoDate }}">{{ latest.date | tanggal }}</time> · Minggu ke-{{ latest.data.week }}{% if latest.data.sample %} · Contoh pembelajaran{% endif %}</p>
       <a class="ink-link" href="{{ latest.url }}">Baca selengkapnya <span aria-hidden="true">→</span></a>
     </article>
     {% else %}<p>Jurnal pertama belum diterbitkan.</p>{% endif %}
