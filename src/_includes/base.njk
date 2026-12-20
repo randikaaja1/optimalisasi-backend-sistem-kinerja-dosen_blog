@@ -1,9 +1,10 @@
+{% set siteTitle = ((identitas.siteTitle or "") | trim) or beranda.title %}
 <!doctype html>
 <html lang="id">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.url != "/" %}{{ title }} · {% endif %}{{ beranda.title }}</title>
+  <title>{% if page.url != "/" %}{{ title }} · {% endif %}{{ siteTitle }}</title>
   <meta name="description" content="{{ description or beranda.description }}">
   <link rel="icon" href="{{ identitas.favicon or '/assets/mark.svg' }}">
   <link rel="stylesheet" href="/assets/site.css">
@@ -20,7 +21,7 @@
   <header class="masthead wrap">
     <a class="brand" href="/">
       {% for logo in [identitas.logo1, identitas.logo2] %}{% if logo %}<img src="{{ logo }}" alt="">{% endif %}{% endfor %}
-      <span>{{ beranda.title }}</span>
+      <span>{{ siteTitle }}</span>
     </a>
     <button type="button" class="menu-toggle" aria-controls="navigasi" aria-expanded="false" hidden>Menu</button>
     <nav id="navigasi" aria-label="Menu utama">

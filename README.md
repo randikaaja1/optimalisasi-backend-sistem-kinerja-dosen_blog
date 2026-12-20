@@ -23,9 +23,9 @@ Buka alamat yang ditampilkan Eleventy (biasanya `http://localhost:8080`). `npm r
 
 Masuk ke [Pages CMS](https://app.pagescms.org/) dengan GitHub. Izinkan akses aplikasi ke repositori blog, lalu pilih repositori dan branch `main`. Menu yang tersedia:
 
-- **Beranda:** unggah foto sampul, isi teks alternatif, lalu sunting judul dan isi kartu deskripsi di bawah foto.
+- **Beranda:** atur judul di atas foto sampul, unggah foto dan isi teks alternatifnya, lalu sunting judul serta isi kartu deskripsi di bawah foto. Judul di atas foto boleh dikosongkan.
 - **Tampilan situs:** pilih **Foto latar** untuk semua halaman dan aktifkan atau matikan **Tampilkan grid**. Kosongkan foto untuk menggunakan latar putih. Pengaturan ini terpisah dari foto sampul Beranda.
-- **Logo dan ikon situs:** unggah hingga dua logo untuk kiri atas dan satu favicon untuk tab browser. Slot logo yang kosong tidak ditampilkan. Jika favicon kosong, situs menggunakan ikon buku bawaan.
+- **Identitas situs:** atur judul situs yang tampil di samping logo dan di tab browser. Unggah hingga dua logo untuk kiri atas dan satu favicon. Jika favicon kosong, situs menggunakan ikon buku bawaan.
 - **Tentang Saya:** nama, NIM, prodi, jurusan, fakultas, periode magang, foto opsional, dan deskripsi profil.
 - **Jurnal Kegiatan:** buat satu entri per kegiatan. Isi judul, tanggal, minggu ke, topik, dan isi jurnal. Gunakan istilah topik yang sama agar filter mengelompokkannya.
 - **Tentang Magang:** nama tempat, alamat, foto opsional, dan deskripsi kegiatan.

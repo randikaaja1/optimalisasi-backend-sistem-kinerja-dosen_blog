@@ -3,11 +3,13 @@ layout: base.njk
 ---
 {% set latest = collections.journal | first %}
 {% set cover = beranda.cover or "/assets/images/diary.webp" %}
+{% set coverTitle = (beranda.coverTitle or "") | trim %}
 <div class="wrap home">
+  {% if coverTitle %}<h1 class="home-cover-title">{{ coverTitle }}</h1>{% endif %}
   <img class="home-cover" src="{{ cover }}" alt="{{ beranda.coverAlt or (figures.notebook.alt if cover == '/assets/images/diary.webp' else '') }}" fetchpriority="high">
 
   <header class="home-description">
-    <h1>{{ beranda.title }}</h1>
+    {% if coverTitle %}<h2>{{ beranda.title }}</h2>{% else %}<h1>{{ beranda.title }}</h1>{% endif %}
     <p class="lead">{{ beranda.intro }}</p>
   </header>
 

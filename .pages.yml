@@ -30,9 +30,10 @@ content:
     path: src/_data/beranda.json
     operations: false
     fields:
-      - { name: title, label: Nama blog, type: string, required: true }
+      - { name: coverTitle, label: Judul di atas foto sampul, type: string }
       - { name: cover, label: Foto sampul, type: image }
       - { name: coverAlt, label: Teks alternatif foto sampul, type: string }
+      - { name: title, label: Judul di bawah foto sampul, type: string, required: true }
       - { name: intro, label: Isi kartu deskripsi, type: text, required: true }
       - { name: description, label: Deskripsi untuk mesin pencari, type: text }
 
@@ -46,11 +47,12 @@ content:
       - { name: showGrid, label: Tampilkan grid, type: boolean, default: true }
 
   - name: identitas
-    label: Logo dan ikon situs
+    label: Identitas situs
     type: file
     path: src/_data/identitas.json
     operations: false
     fields:
+      - { name: siteTitle, label: Judul situs web, type: string, required: true }
       - { name: logo1, label: Logo kiri pertama, type: image }
       - { name: logo2, label: Logo kiri kedua, type: image }
       - { name: favicon, label: Ikon tab browser (favicon), type: image }
