@@ -35,6 +35,15 @@ content:
       - { name: coverAlt, label: Teks alternatif foto sampul, type: string }
       - { name: title, label: Judul di bawah foto sampul, type: string, required: true }
       - { name: intro, label: Isi kartu deskripsi, type: text, required: true }
+      - name: internshipCard
+        label: Kartu isi magang
+        type: object
+        fields:
+          - { name: title, label: Judul kartu, type: string }
+          - { name: goal, label: Tujuan magang, type: text }
+          - { name: activities, label: Kegiatan yang dilakukan, type: text }
+          - { name: results, label: Hasil atau luaran, type: text }
+          - { name: lessons, label: Pembelajaran, type: text }
       - { name: description, label: Deskripsi untuk mesin pencari, type: text }
 
   - name: tampilan

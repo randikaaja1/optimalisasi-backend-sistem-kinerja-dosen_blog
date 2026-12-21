@@ -4,6 +4,11 @@ layout: base.njk
 {% set latest = collections.journal | first %}
 {% set cover = beranda.cover or "/assets/images/diary.webp" %}
 {% set coverTitle = (beranda.coverTitle or "") | trim %}
+{% set internship = beranda.internshipCard %}
+{% set goal = (internship.goal or "") | trim %}
+{% set activities = (internship.activities or "") | trim %}
+{% set results = (internship.results or "") | trim %}
+{% set lessons = (internship.lessons or "") | trim %}
 <div class="wrap home">
   {% if coverTitle %}<h1 class="home-cover-title">{{ coverTitle }}</h1>{% endif %}
   <img class="home-cover" src="{{ cover }}" alt="{{ beranda.coverAlt or (figures.notebook.alt if cover == '/assets/images/diary.webp' else '') }}" fetchpriority="high">
@@ -12,6 +17,24 @@ layout: base.njk
     {% if coverTitle %}<h2>{{ beranda.title }}</h2>{% else %}<h1>{{ beranda.title }}</h1>{% endif %}
     <p class="lead">{{ beranda.intro }}</p>
   </header>
+
+  <section class="home-internship">
+    <h2>{{ ((internship.title or "") | trim) or "Isi Magang" }}</h2>
+    {% if goal or activities or results or lessons %}
+    <dl>
+      {% for label, text in [["Tujuan", goal], ["Kegiatan", activities], ["Hasil", results], ["Pembelajaran", lessons]] %}
+      {% if text %}
+      <div>
+        <dt>{{ label }}</dt>
+        <dd>{{ text }}</dd>
+      </div>
+      {% endif %}
+      {% endfor %}
+    </dl>
+    {% else %}
+    <p>Catatan kegiatan magang akan ditambahkan.</p>
+    {% endif %}
+  </section>
 
   <section class="latest">
     <h2>Jurnal terbaru</h2>
