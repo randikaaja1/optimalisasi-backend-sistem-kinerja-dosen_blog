@@ -40,10 +40,13 @@ content:
         type: object
         fields:
           - { name: title, label: Judul kartu, type: string }
-          - { name: goal, label: Tujuan magang, type: text }
-          - { name: activities, label: Kegiatan yang dilakukan, type: text }
-          - { name: results, label: Hasil atau luaran, type: text }
-          - { name: lessons, label: Pembelajaran, type: text }
+          - name: sections
+            label: Bagian isi magang
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Judul bagian, type: string, required: true }
+              - { name: body, label: Isi bagian, type: text, required: true }
       - { name: description, label: Deskripsi untuk mesin pencari, type: text }
 
   - name: tampilan

@@ -64,10 +64,9 @@ a, button { touch-action: manipulation; }
 .home-description .lead { margin: 0; }
 .home-internship { margin-top: 16px; padding: clamp(24px, 4vw, 60px); background: var(--paper); }
 .home-internship h2 { font-size: var(--subhead); }
-.home-internship dl { display: grid; gap: 18px; margin-top: 22px; }
-.home-internship dl > div { display: grid; grid-template-columns: minmax(8rem, .42fr) minmax(0, 1fr); gap: 6px 24px; }
-.home-internship dt { color: var(--blue); font-weight: 650; }
-.home-internship dd { max-width: 65ch; white-space: pre-line; overflow-wrap: anywhere; }
+.internship-part { margin-top: 24px; }
+.internship-part h3 { font-size: var(--lead); color: var(--blue); }
+.internship-part p { white-space: pre-line; overflow-wrap: anywhere; }
 .latest { padding: clamp(32px, 5vw, 72px) clamp(16px, 4vw, 60px) 0; }
 .latest h2 { font-size: var(--subhead); }
 .latest .ink-link { margin-top: 16px; }
@@ -183,7 +182,6 @@ a, button { touch-action: manipulation; }
   .brand img { height: 30px; max-width: 42px; }
   .masthead nav { grid-column: 1/-1; display: grid; grid-template-columns: 1fr 1fr; }
   .home-description, .latest, .archive-layout { grid-template-columns: 1fr; gap: 18px; }
-  .home-internship dl > div { grid-template-columns: 1fr; }
   .about-spread {
     grid-template-areas: "record" "description";
     grid-template-columns: 1fr;

@@ -7,9 +7,6 @@
   "description": "-",
   "internshipCard": {
     "title": "Isi Magang",
-    "goal": "Mengoptimalkan backend Sistem Kinerja Dosen agar pengelolaan data lebih efisien dan kode lebih mudah dirawat.",
-    "activities": "Menata arsitektur backend dan mengoptimalkan akses data dengan indeks basis data, batch query, pagination, serta caching Redis.",
-    "results": "Backend menyediakan REST API untuk pengelolaan data pendidikan, penelitian, pengabdian kepada masyarakat, dan kegiatan penunjang dosen.",
-    "lessons": ""
+    "sections": []
   }
 }
