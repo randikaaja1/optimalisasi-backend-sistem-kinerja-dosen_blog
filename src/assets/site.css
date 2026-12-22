@@ -61,12 +61,12 @@ a, button { touch-action: manipulation; }
 .home-description, .latest { display: grid; grid-template-columns: 1fr 1.3fr; align-items: start; gap: 4%; }
 .home-description { margin-top: 16px; padding: clamp(24px, 4vw, 60px); background: var(--wash); }
 .home-description :is(h1, h2) { font-size: var(--heading); }
-.home-description .lead { margin: 0; }
+.home-description .lead { max-width: none; margin: 0; }
 .home-internship { margin-top: 16px; padding: clamp(24px, 4vw, 60px); background: var(--paper); }
 .home-internship h2 { font-size: var(--subhead); }
 .internship-part { margin-top: 24px; }
 .internship-part h3 { font-size: var(--lead); color: var(--blue); }
-.internship-part p { white-space: pre-line; overflow-wrap: anywhere; }
+.internship-part p { max-width: none; white-space: pre-line; overflow-wrap: anywhere; }
 .latest { padding: clamp(32px, 5vw, 72px) clamp(16px, 4vw, 60px) 0; }
 .latest h2 { font-size: var(--subhead); }
 .latest .ink-link { margin-top: 16px; }
