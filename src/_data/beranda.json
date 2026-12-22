@@ -5,7 +5,13 @@
   "title": "OPTIMALISASI BACKEND SISTEM KINERJA DOSEN  UNIVERSITAS PENDIDIKAN GANESHA MENGGUNAKAN GO,  POSTGRESQL, DAN REDIS ",
   "intro": "Produk yang dikembangkan selama kegiatan magang di UPA TIK Universitas Pendidikan Ganesha adalah backend Sistem Kinerja Dosen menggunakan Go, PostgreSQL, dan Redis. Pengembangan ini bertujuan untuk mengoptimalkan sistem sebelumnya agar memiliki performa yang lebih baik, pengelolaan data yang lebih efisien, serta arsitektur yang lebih terstruktur.\n\nProduk ini menyediakan REST API untuk mendukung pengelolaan data kinerja dosen, meliputi bidang pendidikan, penelitian, pengabdian kepada masyarakat, dan kegiatan penunjang. Selain itu, sistem dilengkapi dengan fitur autentikasi, pengelolaan hak akses, verifikasi data, import dan export data, serta integrasi dengan layanan eksternal.\n\nOptimalisasi dilakukan melalui penerapan database indexing, batch query, pagination di tingkat basis data, dan caching menggunakan Redis. Pengembangan juga menerapkan arsitektur modular untuk mempermudah pemeliharaan, pengujian, dan pengembangan sistem secara berkelanjutan.",
   "internshipCard": {
-    "title": "Kegiatan Magang"
+    "title": "Kegiatan Magang",
+    "sections": [
+      {
+        "title": "Latar Belakang dan Tujuan",
+        "body": "Sistem Kinerja Dosen Universitas Pendidikan Ganesha merupakan sistem informasi yang digunakan untuk mendukung pengelolaan dan pelaporan aktivitas kinerja dosen. Sistem sebelumnya dikembangkan menggunakan Laravel dan MySQL. Berdasarkan hasil analisis, terdapat beberapa permasalahan pada sisi backend, seperti eksekusi query yang berulang (N+1 query), pengambilan data yang kurang efisien, potensi duplikasi data, serta pengelolaan hak akses yang belum terpusat. Permasalahan tersebut dapat memengaruhi performa, konsistensi data, dan kemudahan pemeliharaan sistem.\n\nBerdasarkan permasalahan tersebut, kegiatan magang ini bertujuan untuk mengoptimalkan backend Sistem Kinerja Dosen melalui pengembangan ulang menggunakan Go, PostgreSQL, dan Redis. Adapun tujuan pengembangan produk ini meliputi:\n\n1. Meningkatkan performa backend dan efisiensi pengambilan data.\n2. Mengurangi jumlah eksekusi query dan penggunaan sumber daya yang tidak diperlukan.\n3. Meningkatkan konsistensi dan integritas data melalui penerapan validasi dan transaksi basis data.\n4. Meningkatkan keamanan sistem melalui pengelolaan autentikasi dan hak akses yang terpusat.\n5. Menghasilkan arsitektur backend yang modular, terstruktur, dan mudah dipelihara.\n\nMelalui pengembangan ini, diharapkan backend Sistem Kinerja Dosen mampu mendukung kebutuhan pengelolaan data secara lebih efisien tanpa mengubah proses bisnis utama yang telah berjalan."
+      }
+    ]
   },
   "description": "-"
 }
