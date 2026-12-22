@@ -1,12 +1,11 @@
 {
-  "title": "OPTIMALISASI BACKEND SISTEM KINERJA DOSEN  UNIVERSITAS PENDIDIKAN GANESHA MENGGUNAKAN GO,  POSTGRESQL, DAN REDIS ",
   "coverTitle": "Jurnal Magang Sistem Informasi",
   "cover": "/assets/uploads/Screenshot 2026-12-20 235736.png",
   "coverAlt": "-",
+  "title": "OPTIMALISASI BACKEND SISTEM KINERJA DOSEN  UNIVERSITAS PENDIDIKAN GANESHA MENGGUNAKAN GO,  POSTGRESQL, DAN REDIS ",
   "intro": "Produk yang dikembangkan selama kegiatan magang di UPA TIK Universitas Pendidikan Ganesha adalah backend Sistem Kinerja Dosen menggunakan Go, PostgreSQL, dan Redis. Pengembangan ini bertujuan untuk mengoptimalkan sistem sebelumnya agar memiliki performa yang lebih baik, pengelolaan data yang lebih efisien, serta arsitektur yang lebih terstruktur.\n\nProduk ini menyediakan REST API untuk mendukung pengelolaan data kinerja dosen, meliputi bidang pendidikan, penelitian, pengabdian kepada masyarakat, dan kegiatan penunjang. Selain itu, sistem dilengkapi dengan fitur autentikasi, pengelolaan hak akses, verifikasi data, import dan export data, serta integrasi dengan layanan eksternal.\n\nOptimalisasi dilakukan melalui penerapan database indexing, batch query, pagination di tingkat basis data, dan caching menggunakan Redis. Pengembangan juga menerapkan arsitektur modular untuk mempermudah pemeliharaan, pengujian, dan pengembangan sistem secara berkelanjutan.",
-  "description": "-",
   "internshipCard": {
-    "title": "Isi Magang",
-    "sections": []
-  }
+    "title": "Kegiatan Magang"
+  },
+  "description": "-"
 }
