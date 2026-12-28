@@ -61,12 +61,18 @@ a, button { touch-action: manipulation; }
 .home-description, .latest { display: grid; grid-template-columns: 1fr 1.3fr; align-items: start; gap: 4%; }
 .home-description { margin-top: 16px; padding: clamp(24px, 4vw, 60px); background: var(--wash); }
 .home-description :is(h1, h2) { font-size: var(--heading); }
-.home-description .lead { max-width: none; margin: 0; }
+.home-description-content { max-width: none; margin: 0; }
+.home-description-content > :first-child, .internship-part-content > :first-child { margin-top: 0; }
+.home-description-content > :last-child, .internship-part-content > :last-child { margin-bottom: 0; }
+.home-description-content img, .internship-part-content img { width: auto; max-width: 100%; height: auto; margin-block: 1em; }
+.home-description-content h1, .home-description-content h2, .home-description-content h3,
+.internship-part-content h1, .internship-part-content h2, .internship-part-content h3 { margin-block: 1em .5em; }
+.home-description-content p, .internship-part-content p { max-width: none; }
 .home-internship { margin-top: 16px; padding: clamp(24px, 4vw, 60px); background: var(--paper); }
 .home-internship h2 { font-size: var(--subhead); }
 .internship-part { margin-top: 24px; }
 .internship-part h3 { font-size: var(--lead); color: var(--blue); }
-.internship-part p { max-width: none; white-space: pre-line; overflow-wrap: anywhere; }
+.internship-part-content { white-space: normal; overflow-wrap: anywhere; }
 .latest { padding: clamp(32px, 5vw, 72px) clamp(16px, 4vw, 60px) 0; }
 .latest h2 { font-size: var(--subhead); }
 .latest .ink-link { margin-top: 16px; }

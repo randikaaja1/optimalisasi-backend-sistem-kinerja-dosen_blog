@@ -34,7 +34,21 @@ content:
       - { name: cover, label: Foto sampul, type: image }
       - { name: coverAlt, label: Teks alternatif foto sampul, type: string }
       - { name: title, label: Judul di bawah foto sampul, type: string, required: true }
-      - { name: intro, label: Isi kartu deskripsi, type: text, required: true }
+      - name: intro
+        label: Isi kartu deskripsi
+        type: rich-text
+        required: true
+        options:
+          path: src/assets/uploads
+          snippets:
+            - label: Heading bagian
+              source: |
+                ## Judul bagian
+
+            - label: Subheading
+              source: |
+                ### Subjudul
+
       - name: internshipCard
         label: Kartu isi magang
         type: object
@@ -46,7 +60,21 @@ content:
             list: true
             fields:
               - { name: title, label: Judul bagian, type: string, required: true }
-              - { name: body, label: Isi bagian, type: text, required: true }
+              - name: body
+                label: Isi bagian
+                type: rich-text
+                required: true
+                options:
+                  path: src/assets/uploads
+                  snippets:
+                    - label: Heading bagian
+                      source: |
+                        ## Judul bagian
+
+                    - label: Subheading
+                      source: |
+                        ### Subjudul
+
       - { name: description, label: Deskripsi untuk mesin pencari, type: text }
 
   - name: tampilan

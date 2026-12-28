@@ -11,7 +11,7 @@ layout: base.njk
 
   <header class="home-description">
     {% if coverTitle %}<h2>{{ beranda.title }}</h2>{% else %}<h1>{{ beranda.title }}</h1>{% endif %}
-    <p class="lead">{{ beranda.intro }}</p>
+    <div class="lead home-description-content">{{ beranda.intro | renderMarkdown | safe }}</div>
   </header>
 
   <section class="home-internship">
@@ -22,7 +22,7 @@ layout: base.njk
     {% if partBody %}
     <div class="internship-part">
       {% if partTitle %}<h3>{{ partTitle }}</h3>{% endif %}
-      <p>{{ partBody }}</p>
+      <div class="internship-part-content">{{ partBody | renderMarkdown | safe }}</div>
     </div>
     {% endif %}
     {% endfor %}
